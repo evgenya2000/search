@@ -35,8 +35,7 @@ export const GlobalStyle = createGlobalStyle`
     outline-offset: 2px;
   }
 
-  /* Reduced motion preference is respected by motion library by default,
-     but we also disable custom CSS transitions for accessibility. */
+  /* Respect the user's reduced-motion preference for accessibility. */
   @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

@@ -12,7 +12,6 @@
 - zustand
 - react-hook-form + zod
 - lucide-react
-- motion (установлен, готов к использованию для анимаций)
 
 ## Архитектура
 
